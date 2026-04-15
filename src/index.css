@@ -1,0 +1,38 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Playwrite NZ Basic", cursive;
+}
+.font{
+    font-family: "Google Sans", sans-serif;
+}
+.hero{
+  background: linear-gradient(
+        to right,
+        #f377b9 0%,
+        #f377b9 50%,
+        white 100%
+    );
+}
+.pink{
+  background-color: white;
+  color: #f04ca3;
+  border-color: #f377b9;
+}
+.pink:hover{
+  color: white;
+  background-color: #f377b9;
+}
+.color-pink{
+ color: #f04ca3;
+}
+.pinky{
+  color: white;
+  background-color: #f377b9;
+}
+.pinky:hover{
+  background-color: white;
+  color: #f04ca3;
+  border-color: #f04ca3;
+} 
